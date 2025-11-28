@@ -1,16 +1,20 @@
-## Hi there 👋
+👨‍💻 About Me: 
+Front-End Developer with 5+ years of experience in Javascript, TypeScript, React.js, Redux, and Tailwind CSS. Passionate about web performance, scalability and frontend architecture.
 
-<!--
-**VijuDev123/Vijudev123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🛠️ Developed a vending machine interface for a leading Italian brand deployed to over 5K vending machines, with over 100K monthly users with React.js and Tailwind CSS, in a micro-frontend architecture .
 
-Here are some ideas to get you started:
+🚀 My motto: “Code is best when users don’t notice it — they just enjoy it.”
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Programming Languages: JavaScript, TypeScript
+
+🔧 Technologies & Tools: React.js, Redux, Next.js, Tailwind CSS, Webpack, Jest, Styled Components, Material UI, Storybook
+
+☁️ Cloud:  CI/CD, Git, AWS,S3, EC2,CDNs, CloudFront
+
+📊 Methodologies: Scrum, Agile, TDD
+
+🌐 Interests: Frontend Development, Frontend Architecture, Performance Optimization
+
+🏸 Hobby: Playing badminton
+
+🎨 Outside of coding, I love decorating my home, cooking new dishes, and spending time with my family.
